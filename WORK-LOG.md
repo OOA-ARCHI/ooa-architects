@@ -4,6 +4,19 @@
 
 > **홈페이지를 실제로 수정하려면 `HOMEPAGE-GUIDE.md`를 먼저 보세요.** 이 문서(`WORK-LOG.md`)는 "무엇을 했는가" 기록이고, `HOMEPAGE-GUIDE.md`는 "어디를 어떻게 고치는가" 레시피입니다.
 
+## 2026-12-09 구글 노출 보강 — 구조화 데이터·이미지 사이트맵 (화면 변화 없음)
+
+- **배경**: 서치 콘솔(7월~12/7) 클릭 113·노출 3,639, 노출 거의 전부가 회사 이름 검색. 프로젝트 이름(송지초등학교·동수영중학교 등)은 이미지 검색 87~135위로 사실상 안 잡힘
+- **index.html**: 기존 ProfessionalService JSON-LD 값은 그대로 두고 `@graph`로 묶어 `@id`·`logo`·두 번째 전화(0507-1308-8321, contact.html 표기)·`employee`(안신·임상재)·`award`(about.html 수상 15건, 준공 2건 제외) 추가 + `WebSite` 노드 추가
+- **project.html**: `CollectionPage` + `ItemList`(35개 프로젝트, 각 `CreativeWork` = 이름·`project.html#슬러그`·첫 이미지·위치·공모/용도/규모) + `BreadcrumbList`. 설명문 「34개/34선」 → 「35개/35선」(실제 35건)
+- **about.html**: `AboutPage` + `Person` 2명(about.html에 적힌 직함만) + `BreadcrumbList`, 팀 사진 alt를 「안신 건축사 — 오오에이건축사사무소 소장」 식으로
+- **press.html**: `CollectionPage` + 보도 5건 `ItemList` / **contact.html**: `ContactPage` + 주소·전화·메일
+- **5개 페이지 공통**: `og:image:width/height/alt`, `twitter:image:alt` 추가
+- **sitemap.xml**: 이미지 사이트맵 항목 170개(프로젝트 155·홈 슬라이드 6·og·팀 등) 추가, lastmod 2026-12-09
+- 구조화 데이터 = 각 페이지 `</head>` 바로 앞 `<!-- 구조화 데이터 2026-12-09 -->` 블록. 프로젝트를 추가하면 project.html 블록의 ItemList에도 한 줄 넣을 것
+- 검사: validator.schema.org 5개 페이지 오류 0·경고 0
+- 서치 콘솔 사이트맵 목록에 잘못 제출된 `work.html`(7/14, 오류 1) 정리 대상
+
 ## 2026-11-10 파비콘을 꽉 찬 원형으로 교체 (네이버 실제 표시 방식 실측 후)
 
 - **증상**: 11/09 정사각 아이콘이 네이버 검색결과에서 회색 원 안에 작은 네모로 보임. 블로그 항목은 노란 원이 꽉 참

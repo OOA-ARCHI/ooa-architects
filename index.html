@@ -17,6 +17,10 @@
   <meta property="og:title" content="오오에이건축사사무소 | 부산 건축설계·설계공모 OOA Architects" />
   <meta property="og:description" content="부산 중구의 건축사사무소 오오에이건축사사무소(OOA Architects). 교육·복지·공공청사·문화·주거·상업·산업시설 설계공모 수상작과 프로젝트를 소개합니다." />
   <meta property="og:image" content="https://www.ooa-architects.com/images/brand/og-cover.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="오오에이건축사사무소 OOA Architects" />
+  <meta name="twitter:image:alt" content="오오에이건축사사무소 OOA Architects" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="오오에이건축사사무소 | 부산 건축설계·설계공모 OOA Architects" />
   <meta name="twitter:description" content="부산 건축사사무소 오오에이건축사사무소(OOA Architects)의 설계공모 수상작과 프로젝트." />
@@ -37,32 +41,105 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "오오에이건축사사무소 (OOA Architects)",
-    "alternateName": ["오오에이건축사사무소", "OOA Architects"],
-    "image": "https://www.ooa-architects.com/images/brand/og-cover.jpg",
-    "url": "https://www.ooa-architects.com/",
-    "telephone": "+82-507-1354-4505",
-    "email": "ooa_archi@naver.com",
-    "description": "부산 중구의 건축사사무소. 교육·복지·공공청사·문화·주거·상업·산업시설 설계공모 및 프로젝트를 수행합니다.",
-    "foundingDate": "2023",
-    "areaServed": {"@type": "AdministrativeArea", "name": "부산광역시"},
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "대청로98, 4층",
-      "addressLocality": "중구",
-      "addressRegion": "부산광역시",
-      "addressCountry": "KR"
-    },
-    "contactPoint": [{
-      "@type": "ContactPoint",
-      "contactType": "customer service",
-      "telephone": "+82-507-1354-4505",
-      "url": "https://pf.kakao.com/_xjDpQn/chat",
-      "areaServed": "KR",
-      "availableLanguage": ["Korean"]
-    }],
-    "sameAs": ["https://www.instagram.com/ooa.studio", "https://blog.naver.com/ooa_architects", "https://pf.kakao.com/_xjDpQn"]
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://www.ooa-architects.com/#organization",
+        "name": "오오에이건축사사무소 (OOA Architects)",
+        "alternateName": [
+          "오오에이건축사사무소",
+          "OOA Architects"
+        ],
+        "image": "https://www.ooa-architects.com/images/brand/og-cover.jpg",
+        "url": "https://www.ooa-architects.com/",
+        "telephone": "+82-507-1354-4505",
+        "email": "ooa_archi@naver.com",
+        "description": "부산 중구의 건축사사무소. 교육·복지·공공청사·문화·주거·상업·산업시설 설계공모 및 프로젝트를 수행합니다.",
+        "foundingDate": "2023",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "부산광역시"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "대청로98, 4층",
+          "addressLocality": "중구",
+          "addressRegion": "부산광역시",
+          "addressCountry": "KR"
+        },
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+82-507-1354-4505",
+            "url": "https://pf.kakao.com/_xjDpQn/chat",
+            "areaServed": "KR",
+            "availableLanguage": [
+              "Korean"
+            ]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "telephone": "+82-507-1308-8321",
+            "areaServed": "KR",
+            "availableLanguage": [
+              "Korean"
+            ]
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/ooa.studio",
+          "https://blog.naver.com/ooa_architects",
+          "https://pf.kakao.com/_xjDpQn"
+        ],
+        "logo": "https://www.ooa-architects.com/favicon-ooa-20261110-512.png",
+        "employee": [
+          {
+            "@type": "Person",
+            "@id": "https://www.ooa-architects.com/about.html#ahn-shin",
+            "name": "안신"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.ooa-architects.com/about.html#lim-sangjae",
+            "name": "임상재"
+          }
+        ],
+        "award": [
+          "2026 [해남군] 유기농산업복합서비스 지원단지 조성사업 설계공모 — 최우수상(2등)",
+          "2026 [부산시] 정관일반산업단지 청년문화센터 건립 설계공모 — 우수상(3등)",
+          "2026 [부산시] 기장군 문동생활권 어촌신활력증진사업 공간조성 건축설계공모 — 우수상(3등)",
+          "2025 [김천시] 김천시 농업 근로자 기숙사 건립사업 설계공모 — 가작(5등)",
+          "2025 [부산시] 해운대여자중학교 공간재구조화 리모델링공사 건축설계공모 — 우수상(3등)",
+          "2025 [함안군] 함안 청소년 꿈활력충전소 조성사업 제안공모 — 최우수상(2등)",
+          "2025 [부산시] 사상구 구립 요양원 건립 건축설계공모 — 가작(5등)",
+          "2025 [대구시] 설화마을 눈꽃마실터 건립공사 건축설계공모 — 최우수상(2등)",
+          "2024 [부산시] 동수영중학교 그린스마트 미래학교 건축설계공모 — 우수상(3등)",
+          "2024 [부산시] 망미 청소년탐구센터 조성사업 건축설계공모 — 우수상(3등)",
+          "2023 [합천군] 합천여자고등학교 그린스마트 미래학교 리모델링 설계공모 — 당선작(1등)",
+          "2023 [포항시] 경상권역 임산물 물류터미널 조성사업 설계공모 — 최우수상(2등)",
+          "2023 [통영시] 남해안 명품전망공간 조성사업 설계공모 — 당선작(1등)",
+          "2023 [부산시] 문현4동 복합청사 건립 건축설계공모 — 장려(4등)",
+          "2023 [김천시] 김천1일반산업단지 복합문화센터 건립사업 설계공모 — 가작(5등)"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.ooa-architects.com/#website",
+        "url": "https://www.ooa-architects.com/",
+        "name": "오오에이건축사사무소 OOA Architects",
+        "alternateName": [
+          "오오에이건축사사무소",
+          "OOA Architects",
+          "오오에이 건축사사무소"
+        ],
+        "inLanguage": "ko-KR",
+        "publisher": {
+          "@id": "https://www.ooa-architects.com/#organization"
+        }
+      }
+    ]
   }
   </script>
 </head>

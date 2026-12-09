@@ -128,7 +128,8 @@ git push origin master                   # 2) ← 이게 실제 배포
 2. **`project.html`** — 해당 **카테고리 묶음 안**에 `<article>` 블록 추가
 3. **`index.html`** — **맨 앞(최신순)** 에 같은 `<article>` 블록 추가
 4. **사이드바** — 5개 HTML 전부의 해당 카테고리 `<ul>`에 `<li><a href="project.html#슬러그">이름</a></li>` 추가
-5. **`sitemap.xml`** `lastmod` 날짜 갱신
+5. **`sitemap.xml`** `lastmod` 날짜 갱신 + 새 이미지 `<image:image>` 항목 추가
+6. **`project.html` 구조화 데이터** — `</head>` 앞 `<!-- 구조화 데이터 2026-12-09 -->` 블록의 `ItemList`에 새 프로젝트 `ListItem` 추가(`numberOfItems`·`position`도 맞춤), 설명문의 「N개 / N선」 숫자도 갱신
 
 > **두 파일의 정렬 기준이 다릅니다.**
 > `index.html` = 최신순(35 → 34 → 33 …) / `project.html` = 사이드바 카테고리 순(주거·상업 → 문화 → 교육 → 복지 → 공공 → 산업)
